@@ -1,0 +1,9 @@
+# FFmpeg لازم يكون مثبت على الجهاز (مش مكتبة بايثون):
+#   https://ffmpeg.org/download.html
+#   على ماك: brew install ffmpeg
+#   على ويندوز: نزّل النسخة من gyang أو من ffmpeg.org وحطها في PATH
+
+# مونتاج برمجي متقدم (MoviePy) - MIT
+# ملاحظة: النسخة 2 فيها واجهة جديدة (with_duration بدل set_duration)
+moviepy>=2.0
+pillow>=10.0

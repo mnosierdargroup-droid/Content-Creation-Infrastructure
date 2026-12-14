@@ -1,0 +1,12 @@
+# تفريغ الصوت (Whisper أسرع) - MIT
+faster-whisper>=1.0
+
+# تعليق صوتي محلي (Piper) - GPL-3.0
+# ملاحظة: ثبته لوحده لأنه بيجيب مكتبات صوت كتير
+# piper-tts
+
+# اختياري: فصل الصوت عن الموسيقى (Demucs) - MIT
+# demucs
+
+# اختياري: تخفيف نويز أقوى (DeepFilterNet) - MIT/Apache-2.0
+# deepfilternet

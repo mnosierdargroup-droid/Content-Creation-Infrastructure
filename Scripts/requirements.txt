@@ -1,0 +1,4 @@
+# مجلد السكريبتات مش محتاج أي مكتبة خارجية.
+# كل الأدوات مكتوبة بـ Python العادي (standard library).
+# الاختياري الوحيد: Ollama لتشغيل موديل لغوي على جهازك مجاناً.
+# تحميل Ollama: https://ollama.com/download  (المشروع نفسه: https://github.com/ollama/ollama)

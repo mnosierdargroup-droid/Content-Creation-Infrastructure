@@ -1,0 +1,11 @@
+# شيل الخلفية - MIT
+rembg>=2.0
+pillow>=10.0
+
+# توليد الصور محلياً - Apache-2.0
+# ثبّت السطر اللي تحت لو عندك كارت شاشة (NVIDIA). حجمه كبير (~2GB).
+# torch
+# diffusers>=0.30
+# transformers
+# accelerate
+# safetensors

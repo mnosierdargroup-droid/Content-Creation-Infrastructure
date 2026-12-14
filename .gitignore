@@ -1,0 +1,21 @@
+# ملفات مؤقتة ومخرجات تشغيل
+__pycache__/
+*.pyc
+out/
+briefs/
+scripts/
+tmp/
+.DS_Store
+
+# موديلات وأصوات كبيرة (بتنزّل على الجهاز، مش بتترفع)
+voices/
+models/
+*.onnx
+*.bin
+*.safetensors
+
+# أسرار (عمرها ما تترفع)
+.env
+*.key
+*.pem
+secrets/
